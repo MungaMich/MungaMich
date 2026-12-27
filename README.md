@@ -16,6 +16,12 @@ The app is set up to update every month and score its past forecasts against rea
 
 **[Open the app](https://kenya-food-prices.streamlit.app/)** · Python, scikit-learn, GitHub Actions
 
+### [Does weather improve malaria forecasts in Malawi?](https://github.com/MungaMich/malawi-malaria-forecasting)
+
+Not in this test, which covered 27 districts from 2019 to 2023. Recent cases and the time of year cut the error three months ahead by 22% compared with repeating last year's figure, but adding rainfall, temperature and soil moisture gave no clear gain. I also planted weather effects of known size to see what the method could detect, and it could still miss a modest one. The errors are too large for setting medicine stocks on their own.
+
+**[Open the dashboard](https://malawi-malaria-forecasts.streamlit.app/)** · Python, scikit-learn, time series
+
 ### [Who is likely to report heart disease?](https://github.com/MungaMich/heart-disease-risk)
 
 Using 17 survey answers, a model finds about three in four people who report heart disease, with about 30% fewer invitations to a check than a rule based on age and sex. I also tested it on US surveys from 2022 and 2025. It kept most of that advantage, but it finds fewer of the cases in women than in men. It is not a medical tool.
